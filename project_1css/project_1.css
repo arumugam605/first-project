@@ -1,0 +1,138 @@
+body{
+    margin: 0;
+    padding: 0;
+    background: #f2f7f7;
+background: linear-gradient(0deg, rgba(242, 247, 247, 1) 0%, rgba(253, 45, 45, 1) 100%);
+height: 1800px;
+background-repeat: no-repeat;
+}
+.ad{
+    position: relative;
+    left: 280px;
+    z-index: 2;
+}
+button{
+    position: relative;
+    bottom:385px;
+    right: 25px;
+}
+
+#top{
+    background-color: red;
+    font-size: 40px;
+    height: 70px;
+    text-align: center;
+    text-transform:uppercase;
+}
+ol{
+    display: flex;
+    background-color: black;
+    color: white;
+    list-style: none;
+    margin-bottom: 50px;
+}
+li{
+    box-sizing: border-box;
+   margin: 40px;
+    
+}
+li:hover{
+    border: 2px solid white;
+    padding: 5px;
+    cursor:pointer;
+}
+.main{
+    display: inline-block;
+    z-index: 1;
+}
+.headphone{
+    background-color:rgba(165, 163, 163, 0.178);
+     height: 430px;
+    width: 288px;
+    border: 2px solid black;
+    margin: 10px;
+    position: relative;
+    left: 100px;
+    padding: 10px;
+    text-align: center;
+    border-radius: 20px;
+}
+.tv{
+   height: 430px;
+    width: 288px;
+    border: 2px solid black;
+    margin: 10px;
+    position: relative;
+    bottom: 458px;
+    left: 530px;
+    padding: 10px;
+    text-align: center;
+    border-radius: 20px;
+     background-color:rgba(165, 163, 163, 0.178);
+}
+.mobile{
+     height: 430px;
+    width: 288px;
+    border: 2px solid black;
+    margin: 10px;
+    position: relative;
+    bottom: 920px;
+    left: 950px;
+    padding: 10px;
+    text-align: center;
+    border-radius: 20px;
+     background-color:rgba(165, 163, 163, 0.178);
+}
+.laptop{
+    height: 430px;
+    width: 288px;
+    border: 2px solid black;
+    margin: 10px;
+    position: relative;
+    bottom: 900px;
+    left: 100px;
+    padding: 10px;
+    text-align: center;
+    border-radius: 20px;
+     background-color:rgba(165, 163, 163, 0.178);
+}
+.washing{
+    height: 430px;
+    width: 288px;
+    border: 2px solid black;
+    margin: 10px;
+    position: relative;
+    bottom: 1365px;
+    left: 530px;
+    padding: 10px;
+    text-align: center;
+    border-radius: 20px;
+     background-color:rgba(165, 163, 163, 0.178);
+}
+.speaker{
+    height: 430px;
+    width: 288px;
+    border: 2px solid black;
+    margin: 10px;
+    position: relative;
+    bottom: 1830px;
+    left: 945px;
+     padding: 10px;
+    text-align: center;
+    border-radius: 20px;
+     background-color:rgba(165, 163, 163, 0.178);
+}
+h1{
+    text-transform: uppercase;
+
+}
+ #a{
+    background-color: red;
+    width: fit-content;
+    padding: 8px;
+    border-radius: 10px;
+} 
+#b{
+    font-size: 20px;
+}
+
